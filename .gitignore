@@ -1,0 +1,22 @@
+# Python caches & artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Experiment checkpoints & temporary outputs
+checkpoints/
+_smoke_*/
+*.pt
+*.jsonl
+
+# Unpublished manuscript drafts, PDFs & markdown notes
+IJCAI_RL/
+IJCAI_RL_VI/
+*.pdf
+*.md
+
+# OS junk
+.DS_Store
+Thumbs.db
